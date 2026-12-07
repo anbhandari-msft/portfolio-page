@@ -2,6 +2,10 @@
 
 A personal portfolio built to practice HTML fundamentals and basic inline CSS. The focus is learning by writing, experimenting, and checking the result in a browser, not using frameworks or generated templates.
 
+Read the [learning notes](learnings.html) for a browser-friendly walkthrough of the concepts practiced and an expandable portfolio screenshot.
+
+The learning guide adds a visual practice flow, expandable code examples, and an interactive checklist using HTML and embedded CSS, without JavaScript or external libraries. The original portfolio remains a basic HTML and inline CSS exercise.
+
 ## Start with Hands-On Practice
 
 To practice without inline code suggestions in VS Code:
